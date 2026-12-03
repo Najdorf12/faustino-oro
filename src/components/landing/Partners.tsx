@@ -72,9 +72,9 @@ export default async function Partners() {
               href={p.href}
               target="_blank"
               rel="noopener noreferrer"
-              className="group flex flex-col items-center gap-2.5 shadow-lg shadow-sky-900 bg-linear-to-tr from-zinc-900/40 to-zinc-900/70 border border-sky-800 hover:border-zinc-700 rounded-2xl py-2 px-16 transition-colors duration-400 md:backdrop-blur-[1px] max-w-75 lg:max-w-70 xl:max-w-80 lg:px-6 xl:px-6 xl:py-3 xl:w-80 2xl:max-w-90 2xl:w-90 3xl:max-w-120 3xl:w-100   "
+              className="group flex flex-col items-center gap-2.5 shadow-lg shadow-sky-900 bg-linear-to-tr from-zinc-900/40 to-zinc-900/70 border border-sky-800 hover:border-zinc-700 rounded-2xl py-2 px-16 transition-colors duration-400 md:backdrop-blur-[1px] max-w-75 lg:max-w-70 xl:max-w-80 lg:px-6 xl:px-6 xl:py-3 xl:w-80 2xl:max-w-85 2xl:w-85  3xl:max-w-120 3xl:w-90 "
             >
-              <div className="w-40 h-14 xl:w-46 xl:h-16 rounded-lg flex items-center justify-center 2xl:w-56 2xl:h-24 3xl:w-59 3xl:h-26">
+              <div className="w-40 h-14 xl:w-46 xl:h-16 rounded-lg flex items-center justify-center 2xl:w-50 2xl:h-20 3xl:w-52 3xl:h-24">
                 <Image
                   src={p.logo}
                   alt={p.name}
